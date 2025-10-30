@@ -1,0 +1,57 @@
+.app-container{
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9900 0%, rgb(0, 26, 255) 100%);
+  padding: 32px;
+}
+.content-wrapper{
+  max-width: 768px;
+  margin: 0 auto;
+}
+header{
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+header h1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 2.2em;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+header p{
+  color: #dbeafe;
+  font-size: 1.2em;
+}
+
+.busca-box{
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 30px #000;
+}
+
+.busca-container{
+  display: flex;
+  gap: 8px;
+}
+
+.busca-container input{
+  flex: 1;
+  padding: 12px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: nome;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.busca-container input:focus{
+  border-color: #fff;
+  box-shadow: 0 0 0 3.5px; color: #03155276;0pm,  vgbnhj
+}
